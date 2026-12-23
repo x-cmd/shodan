@@ -4,16 +4,37 @@ data:
   - name:
       en: "Where the exposure is"
       cn: "暴露面在哪里"
+      es: "Dónde está la exposición"
+      ja: "露出はどこにあるか"
+      de: "Wo die Exposition liegt"
+      ko: "노출이 있는 곳"
+      pl: "Gdzie jest ekspozycja"
+      pt-br: "Onde está a exposição"
+      pt-pt: "Onde está a exposição"
     qa:
       - id: product-vs-abuse
         question:
           en: "Are the hot countries the same for products and for abuse?"
           cn: "产品和滥用的热门国家是同一批吗？"
+          es: "¿Coinciden los países destacados en productos y en abuso?"
+          ja: "製品が多い国と、悪用が多い国は同じですか？"
+          de: "Sind die Hotspot-Länder bei Produkten und bei Missbrauch dieselben?"
+          ko: "제품이 많은 국가와 악용이 많은 국가는 같습니까?"
+          pl: "Czy te same kraje przodują w produktach i w nadużyciach?"
+          pt-br: "Os países mais quentes são os mesmos para produtos e para abuso?"
+          pt-pt: "Os países mais «quentes» são os mesmos nos produtos e no abuso?"
         answer:
           en: >
             No. "Where is the product" and "where is the abuse" are different questions. Exposed nginx concentrates in a few large hosting economies — Hong Kong stands out, because its hosting market is dense with small, cheap, frequently-configured servers. Exposed telnet and RDP concentrate in whichever providers resell access. The first chart is about market structure; the second is about who to block.
           cn: >
             不是。「产品在哪里」和「滥用在哪里」是两个问题。暴露的 nginx 集中在少数几个大型托管经济体——香港尤其突出，因为它的托管市场密集地分布着便宜、经常被重新配置的服务器。暴露的 telnet 和 RDP 则集中在那些转售接入的服务商身上。前一张讲的是市场结构，后一张讲的是该封谁。
+          es: "No. «Dónde está el producto» y «dónde está el abuso» son preguntas distintas. El nginx expuesto se concentra en unas pocas grandes economías del hosting; Hong Kong destaca porque su mercado de alojamiento está repleto de servidores pequeños, baratos y configurados con frecuencia. El telnet y el RDP expuestos se concentran en los proveedores que revenden acceso, sean cuales sean. El primer gráfico habla de la estructura del mercado; el segundo, de a quién bloquear."
+          ja: "いいえ。「製品がどこにあるか」と「悪用がどこで起きるか」は別の問いです。露出した nginx は、いくつかの大規模なホスティング経済圏に集中します。中でも香港が目立つのは、小型で安価な、頻繁に設定されるサーバーがホスティング市場にひしめいているからです。露出した telnet や RDP は、アクセス権を再販しているプロバイダーに集中します。1 つ目のグラフは市場構造の話で、2 つ目は誰をブロックすべきかの話です。"
+          de: "Nein. „Wo ist das Produkt“ und „wo ist der Missbrauch“ sind verschiedene Fragen. Exponiertes nginx konzentriert sich auf wenige große Hosting-Standorte – Hongkong sticht heraus, weil sein Hosting-Markt dicht mit kleinen, billigen, häufig konfigurierten Servern besetzt ist. Exponiertes Telnet und RDP konzentrieren sich bei den Providern, die Zugänge weiterverkaufen. Im ersten Diagramm geht es um die Marktstruktur, im zweiten darum, wen man blockieren sollte."
+          ko: "아닙니다. \"제품이 어디에 있는가\"와 \"악용이 어디에서 일어나는가\"는 서로 다른 질문입니다. 노출된 nginx는 몇몇 대형 호스팅 경제권에 집중됩니다. 특히 홍콩이 두드러지는데, 그곳의 호스팅 시장에는 작고 저렴하며 자주 설정되는 서버가 빽빽하기 때문입니다. 노출된 telnet과 RDP는 접근 권한을 재판매하는 사업자에게 집중됩니다. 첫 번째 차트는 시장 구조에 관한 것이고, 두 번째는 누구를 차단할지에 관한 것입니다."
+          pl: "Nie. „Gdzie jest produkt” i „gdzie są nadużycia” to dwa różne pytania. Wystawione instancje nginx skupiają się w kilku dużych gospodarkach hostingowych – wyróżnia się Hongkong, bo tamtejszy rynek hostingu jest gęsto zapełniony małymi, tanimi i często konfigurowanymi serwerami. Wystawiony telnet i RDP skupiają się u tych dostawców, którzy odsprzedają dostęp. Pierwszy wykres mówi o strukturze rynku, drugi o tym, kogo blokować."
+          pt-br: "Não. \"Onde está o produto\" e \"onde está o abuso\" são perguntas diferentes. O nginx exposto se concentra em poucas grandes economias de hospedagem — Hong Kong se destaca porque seu mercado de hospedagem é denso, cheio de servidores pequenos, baratos e reconfigurados com frequência. Telnet e RDP expostos se concentram nos provedores que revendem acesso, sejam eles quais forem. O primeiro gráfico trata da estrutura de mercado; o segundo, de quem bloquear."
+          pt-pt: "Não. «Onde está o produto» e «onde está o abuso» são perguntas diferentes. O nginx exposto concentra-se em algumas grandes economias de alojamento — Hong Kong destaca-se, porque o seu mercado de alojamento está repleto de servidores pequenos, baratos e reconfigurados com frequência. O telnet e o RDP expostos concentram-se nos fornecedores que revendem acesso, sejam eles quais forem. O primeiro gráfico trata da estrutura do mercado; o segundo, de quem bloquear."
         confidence: 10
         reference:
           - docs/2-exposure/02-where/en.md

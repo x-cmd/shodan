@@ -4,16 +4,37 @@ data:
   - name:
       en: "What Shodan measures, and what this page does with it"
       cn: "Shodan 度量的是什么，这个页面拿它做什么"
+      es: "Qué mide Shodan y qué hace esta página con ello"
+      ja: "Shodan が何を測っているか、そしてこのページがそれをどう扱うか"
+      de: "Was Shodan misst und was diese Seite daraus macht"
+      ko: "Shodan이 측정하는 것과 이 페이지가 그것을 활용하는 방식"
+      pl: "Co mierzy Shodan i co robi z tym ta strona"
+      pt-br: "O que o Shodan mede e o que esta página faz com isso"
+      pt-pt: "O que o Shodan mede e o que esta página faz com isso"
     qa:
       - id: what-is-this
         question:
           en: "What is this page?"
           cn: "这个页面是什么？"
+          es: "¿Qué es esta página?"
+          ja: "このページは何ですか？"
+          de: "Was ist diese Seite?"
+          ko: "이 페이지는 무엇입니까?"
+          pl: "Czym jest ta strona?"
+          pt-br: "O que é esta página?"
+          pt-pt: "O que é esta página?"
         answer:
           en: >
             It is the Shodan query facets, rendered as pictures. Shodan already lets you break any search down by 39 dimensions — country, port, ASN, OS, TLS fingerprint, SSH key, CVE, WAF and more. Those breakdowns come back as JSON, and JSON in an issue or a blog post is something people scroll past. Every figure here is the same breakdown, rendered, with the query left editable in the URL so it can be pointed at your own assets instead.
           cn: >
             这是把 Shodan 的查询 facet 渲染成了图。Shodan 本来就能把任意一次搜索按 39 个维度拆开——国家、端口、ASN、操作系统、TLS 指纹、SSH 密钥、CVE、WAF 等等。这些分解结果是 JSON，而 JSON 放进 issue 或博客里，别人只会划过去。这里的每一张图都是同样的分解，只是渲染出来了，而且查询在 URL 里保持可编辑，可以指向你自己的资产。
+          es: "Son las facetas de consulta de Shodan, convertidas en gráficos. Shodan ya te permite desglosar cualquier búsqueda en 39 dimensiones: país, puerto, ASN, sistema operativo, huella TLS, clave SSH, CVE, WAF y más. Esos desgloses se devuelven en JSON, y el JSON en una incidencia o en una entrada de blog es algo que la gente pasa de largo. Cada figura de aquí es ese mismo desglose, representado gráficamente, con la consulta editable en la URL para que puedas apuntarla a tus propios activos."
+          ja: "Shodan のクエリファセットを図にしたものです。Shodan では、どんな検索結果も 39 の切り口（国、ポート、ASN、OS、TLS フィンガープリント、SSH 鍵、CVE、WAF など）で内訳を出せます。ただ、その内訳は JSON で返ってきます。issue やブログ記事に貼られた JSON は、読み飛ばされるのがオチです。このページの図はすべて同じ内訳を描画したもので、クエリは URL 内で編集できるようにしてあるため、代わりに自分の資産に向けることもできます。"
+          de: "Es sind die Query-Facetten von Shodan, als Grafiken dargestellt. Mit Shodan lässt sich schon jetzt jede Suche nach 39 Dimensionen aufschlüsseln – Land, Port, ASN, OS, TLS-Fingerprint, SSH-Key, CVE, WAF und mehr. Diese Aufschlüsselungen kommen als JSON zurück, und JSON in einem Issue oder Blogpost ist etwas, worüber man hinwegscrollt. Jede Abbildung hier ist genau diese Aufschlüsselung, gerendert, wobei die Query in der URL editierbar bleibt, sodass Sie sie stattdessen auf Ihre eigenen Assets richten können."
+          ko: "Shodan의 query facets를 그림으로 렌더링한 것입니다. Shodan은 이미 국가, 포트, ASN, OS, TLS fingerprint, SSH key, CVE, WAF 등 39개 차원으로 모든 검색 결과를 세분화해 볼 수 있게 해 줍니다. 이 분류 결과는 JSON으로 반환되는데, 이슈나 블로그 글에 붙은 JSON은 사람들이 그냥 스크롤해 넘겨 버립니다. 여기 있는 모든 그림은 같은 분류 결과를 렌더링한 것이며, URL의 쿼리를 그대로 편집할 수 있으므로 대신 자신의 자산을 대상으로 지정할 수 있습니다."
+          pl: "To facety zapytań Shodana narysowane jako wykresy. Shodan już teraz pozwala rozbić dowolne wyszukiwanie według 39 wymiarów – kraju, portu, ASN, systemu operacyjnego, fingerprintu TLS, klucza SSH, CVE, WAF i innych. Te zestawienia wracają jako JSON, a JSON w zgłoszeniu czy wpisie na blogu to coś, co ludzie przewijają bez czytania. Każda grafika tutaj to to samo zestawienie w formie wykresu, z zapytaniem, które nadal możesz edytować w adresie URL i skierować na własne zasoby."
+          pt-br: "São as facetas de consulta do Shodan, renderizadas como imagens. O Shodan já permite detalhar qualquer busca por 39 dimensões — país, porta, ASN, SO, fingerprint TLS, chave SSH, CVE, WAF e mais. Esses detalhamentos voltam em JSON, e JSON em uma issue ou em um post de blog é algo que as pessoas pulam. Cada figura aqui é esse mesmo detalhamento, renderizado, com a consulta mantida editável na URL para que você possa apontá-la para os seus próprios ativos."
+          pt-pt: "São as facetas de consulta do Shodan, desenhadas em gráficos. O Shodan já permite decompor qualquer pesquisa por 39 dimensões — país, porto, ASN, sistema operativo, impressão digital TLS, chave SSH, CVE, WAF e outras. Essas decomposições são devolvidas em JSON, e o JSON numa issue ou num artigo de blogue é daquelas coisas que as pessoas passam à frente. Cada figura aqui é essa mesma decomposição, desenhada, com a consulta deixada editável no URL para que a possas apontar aos teus próprios ativos."
         confidence: 10
         reference:
           - docs/1-overview/01-about/en.md
