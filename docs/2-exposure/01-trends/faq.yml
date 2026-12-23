@@ -4,16 +4,37 @@ data:
   - name:
       en: "Service exposure over time"
       cn: "服务暴露面的时间走势"
+      es: "Exposición de servicios a lo largo del tiempo"
+      ja: "サービス露出の推移"
+      de: "Exponierte Dienste im Zeitverlauf"
+      ko: "시간에 따른 서비스 노출 추이"
+      pl: "Ekspozycja usług w czasie"
+      pt-br: "Exposição de serviços ao longo do tempo"
+      pt-pt: "Exposição de serviços ao longo do tempo"
     qa:
       - id: is-nginx-winning
         question:
           en: "Is nginx winning?"
           cn: "是 nginx 在赢吗？"
+          es: "¿Está ganando nginx?"
+          ja: "nginx は勝っているのですか？"
+          de: "Liegt nginx vorn?"
+          ko: "nginx가 이기고 있습니까?"
+          pl: "Czy nginx wygrywa?"
+          pt-br: "O nginx está vencendo?"
+          pt-pt: "O nginx está a ganhar?"
         answer:
           en: >
             Not necessarily, and the chart does not claim it. nginx sits above apache throughout the window and the gap widens toward 2026 — but both lines fall from their 2022 peaks. The catch is that Shodan's scanning capacity also changes over time, which pushes counts up for reasons unrelated to the software, so any decline is the net of two forces. That is why trends are best read comparatively: two curves measured the same way over the same window are far more trustworthy than one curve's absolute level.
           cn: >
             不一定，这张图也不这么声称。整个窗口里 nginx 都在 apache 之上，而且到 2026 年差距还在拉大——但两条线都从 2022 年的高点往下走。关键在于 Shodan 的扫描能力也在变，这会把计数往上推，而这个推力跟被测软件无关，所以任何下降都是两个力量相抵后的净值。因此趋势最好做相对比较：同一套方式、同一窗口量出的两条曲线，远比单条曲线的绝对水位可信。
+          es: "No necesariamente, y el gráfico no lo afirma. nginx se mantiene por encima de apache durante todo el periodo y la distancia aumenta hacia 2026, pero ambas líneas caen desde sus máximos de 2022. El problema es que la capacidad de escaneo de Shodan también cambia con el tiempo, lo que infla los recuentos por motivos ajenos al software, así que cualquier descenso es el resultado neto de dos fuerzas. Por eso las tendencias se leen mejor de forma comparativa: dos curvas medidas del mismo modo durante el mismo periodo son mucho más fiables que el nivel absoluto de una sola."
+          ja: "そうとは限りませんし、このグラフもそうは主張していません。期間全体を通じて nginx は apache を上回り、2026 年にかけて差は広がっていますが、どちらの線も 2022 年のピークからは下がっています。注意が必要なのは、Shodan のスキャン能力も時間とともに変化するという点です。これはソフトウェアとは無関係な理由で件数を押し上げるため、減少が見えていても、それは 2 つの力を差し引きした結果です。だからこそ、傾向は比較で読むのが一番です。同じ期間に同じ方法で測った 2 本の曲線は、1 本の曲線の絶対値よりもはるかに信頼できます。"
+          de: "Nicht unbedingt, und das Diagramm behauptet es auch nicht. nginx liegt im gesamten Zeitraum über apache, und der Abstand wächst bis 2026 – aber beide Linien fallen von ihren Höchstständen 2022 ab. Der Haken: Auch die Scan-Kapazität von Shodan verändert sich mit der Zeit, was die Zahlen aus Gründen nach oben treibt, die nichts mit der Software zu tun haben. Jeder Rückgang ist also das Nettoergebnis zweier Kräfte. Deshalb liest man Trends am besten vergleichend: Zwei Kurven, die über denselben Zeitraum auf dieselbe Weise gemessen wurden, sind weitaus vertrauenswürdiger als das absolute Niveau einer einzelnen."
+          ko: "반드시 그렇지는 않으며, 차트도 그렇게 주장하지 않습니다. nginx는 전 기간에 걸쳐 apache보다 위에 있고 2026년으로 갈수록 격차가 벌어지지만, 두 선 모두 2022년의 정점에서 내려오고 있습니다. 함정은 Shodan의 스캔 역량도 시간에 따라 변한다는 점입니다. 이 때문에 소프트웨어와 무관한 이유로 수치가 올라가므로, 어떤 감소세든 두 가지 힘이 상쇄된 결과입니다. 그래서 추세는 비교해서 읽는 것이 가장 좋습니다. 같은 기간에 같은 방식으로 측정한 두 곡선은 한 곡선의 절대 수준보다 훨씬 믿을 만합니다."
+          pl: "Niekoniecznie, i wykres wcale tego nie twierdzi. nginx utrzymuje się powyżej apache przez cały badany okres, a różnica rośnie w stronę 2026 roku – ale obie linie spadają od szczytów z 2022 roku. Haczyk polega na tym, że możliwości skanowania Shodana też zmieniają się w czasie, co podbija liczniki z powodów niezwiązanych z samym oprogramowaniem, więc każdy spadek jest wypadkową dwóch sił. Dlatego trendy najlepiej czytać porównawczo: dwie krzywe mierzone tak samo w tym samym okresie są znacznie bardziej wiarygodne niż bezwzględny poziom jednej z nich."
+          pt-br: "Não necessariamente, e o gráfico não afirma isso. O nginx fica acima do apache durante toda a janela, e a diferença aumenta em direção a 2026 — mas as duas linhas caem em relação aos picos de 2022. O porém é que a capacidade de varredura do Shodan também muda com o tempo, o que infla as contagens por motivos alheios ao software, de modo que qualquer queda é o saldo de duas forças. Por isso é melhor ler as tendências de forma comparativa: duas curvas medidas do mesmo jeito na mesma janela são muito mais confiáveis do que o nível absoluto de uma só."
+          pt-pt: "Não necessariamente, e o gráfico não afirma que esteja. O nginx mantém-se acima do apache durante todo o período e a diferença aumenta à medida que se aproxima 2026 — mas ambas as linhas descem desde os picos de 2022. O problema é que a capacidade de análise do Shodan também varia ao longo do tempo, o que faz subir as contagens por motivos alheios ao software, pelo que qualquer descida é o resultado líquido de duas forças. É por isso que as tendências devem ser lidas de forma comparativa: duas curvas medidas da mesma maneira no mesmo período são muito mais fiáveis do que o nível absoluto de uma só curva."
         confidence: 10
         reference:
           - docs/2-exposure/01-trends/en.md

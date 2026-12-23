@@ -4,16 +4,37 @@ data:
   - name:
       en: "CISA Known Exploited Vulnerabilities"
       cn: "CISA 已被利用漏洞目录"
+      es: "Vulnerabilidades explotadas conocidas (KEV) de CISA"
+      ja: "CISA Known Exploited Vulnerabilities"
+      de: "CISA Known Exploited Vulnerabilities"
+      ko: "CISA Known Exploited Vulnerabilities"
+      pl: "Znane wykorzystywane podatności CISA (KEV)"
+      pt-br: "Vulnerabilidades exploradas conhecidas da CISA"
+      pt-pt: "Vulnerabilidades exploradas conhecidas (KEV) da CISA"
     qa:
       - id: microsoft-most-kevs
         question:
           en: "Microsoft has the most KEV entries — does that mean Microsoft is the worst offender?"
           cn: "Microsoft 的 KEV 条目最多，这说明它问题最大吗？"
+          es: "Microsoft tiene más entradas en KEV: ¿significa eso que Microsoft es el peor?"
+          ja: "KEV の登録が最も多いのは Microsoft です。つまり Microsoft が一番ひどいということですか？"
+          de: "Microsoft hat die meisten KEV-Einträge – heißt das, Microsoft ist der schlimmste Übeltäter?"
+          ko: "Microsoft의 KEV 항목이 가장 많습니다. 그러면 Microsoft가 최악이라는 뜻입니까?"
+          pl: "Microsoft ma najwięcej wpisów w KEV – czy to znaczy, że jest największym winowajcą?"
+          pt-br: "A Microsoft tem mais entradas no KEV — isso significa que ela é a pior de todas?"
+          pt-pt: "A Microsoft é quem tem mais entradas no KEV — isso significa que a Microsoft é a pior infratora?"
         answer:
           en: >
             Not really. Microsoft's number flatters it: it covers a product line with dozens of separately-versioned components, each generating its own CVE. The sharper cut is the ransomware column — Fortinet, SonicWall, Ivanti and Oracle all have a higher share of ransomware-linked entries than their raw count suggests, because VPN and edge appliances are what ransomware operators actually get in through. "Microsoft has the most KEVs" is true and mostly uninteresting; "Fortinet has 14 and more than half are ransomware-linked" is a finding.
           cn: >
             未必。这个数字对微软反而是美化的：它覆盖的是一条有几十个独立版本组件的产品线，每个组件都自己开一堆 CVE。更锋利的切法是勒索软件那一列——Fortinet、SonicWall、Ivanti、Oracle 的勒索软件关联占比都高于其总数所暗示的比例，因为 VPN 和边缘设备才是勒索软件团伙真正进来的门。「Microsoft 的 KEV 最多」为真但基本没意思；「Fortinet 有 14 条且一半以上与勒索软件相关」才是一个发现。
+          es: "En realidad, no. La cifra de Microsoft engaña un poco: abarca una línea de productos con decenas de componentes versionados por separado, cada uno de los cuales genera sus propios CVE. El corte más revelador es la columna de ransomware: Fortinet, SonicWall, Ivanti y Oracle tienen una proporción de entradas vinculadas a ransomware mayor de lo que sugiere su recuento bruto, porque los dispositivos VPN y de perímetro son por donde de verdad entran los operadores de ransomware. «Microsoft tiene más KEV» es cierto y, en general, poco interesante; «Fortinet tiene 14 y más de la mitad están vinculadas a ransomware» es un hallazgo."
+          ja: "そうとも言えません。Microsoft の件数は実態より大きく見えます。別々にバージョン管理される何十ものコンポーネントからなる製品群を抱えていて、それぞれが独自の CVE を生むからです。より鋭い切り口はランサムウェアの列です。Fortinet、SonicWall、Ivanti、Oracle はいずれも、ランサムウェア関連の登録の割合が、単純な件数から想像されるより高くなっています。ランサムウェアの実行者が実際に侵入口にしているのは、VPN やエッジアプライアンスだからです。「KEV が最も多いのは Microsoft」は事実ですが、ほとんど面白みがありません。「Fortinet は 14 件で、その半数超がランサムウェア関連」こそが発見と呼べるものです。"
+          de: "Nicht wirklich. Die Zahl für Microsoft täuscht: Sie umfasst eine Produktlinie mit Dutzenden separat versionierter Komponenten, von denen jede ihre eigenen CVEs hervorbringt. Aussagekräftiger ist die Ransomware-Spalte – Fortinet, SonicWall, Ivanti und Oracle haben alle einen höheren Anteil ransomwarebezogener Einträge, als ihre reine Anzahl vermuten lässt, denn VPN- und Edge-Appliances sind das, worüber Ransomware-Akteure tatsächlich eindringen. „Microsoft hat die meisten KEVs“ ist wahr und weitgehend uninteressant; „Fortinet hat 14, und mehr als die Hälfte steht mit Ransomware in Verbindung“ ist ein Befund."
+          ko: "꼭 그렇지는 않습니다. Microsoft의 수치는 실상보다 부풀려 보입니다. 버전이 따로 관리되는 수십 개의 구성 요소로 이루어진 제품군을 포괄하며, 각 구성 요소가 저마다 CVE를 만들어 내기 때문입니다. 더 날카로운 기준은 랜섬웨어 열입니다. Fortinet, SonicWall, Ivanti, Oracle은 모두 랜섬웨어 연관 항목의 비율이 단순 건수에서 짐작되는 것보다 높은데, 랜섬웨어 운영자가 실제로 침투하는 통로가 VPN과 edge 장비이기 때문입니다. \"Microsoft의 KEV가 가장 많다\"는 사실이지만 대체로 흥미롭지 않습니다. \"Fortinet은 14개이고 그중 절반 이상이 랜섬웨어와 연관되어 있다\"야말로 의미 있는 발견입니다."
+          pl: "Niezupełnie. Liczba przy Microsofcie jest myląca: obejmuje linię produktów z dziesiątkami osobno wersjonowanych komponentów, a każdy z nich generuje własne CVE. Ostrzejszy obraz daje kolumna ransomware – Fortinet, SonicWall, Ivanti i Oracle mają większy udział wpisów powiązanych z ransomware, niż sugerowałaby sama ich liczba, bo to przez VPN-y i urządzenia brzegowe operatorzy ransomware faktycznie dostają się do środka. „Microsoft ma najwięcej KEV” to prawda, w dodatku mało ciekawa; „Fortinet ma ich 14 i ponad połowa wiąże się z ransomware” to już konkretne odkrycie."
+          pt-br: "Na verdade, não. O número da Microsoft engana: ele cobre uma linha de produtos com dezenas de componentes versionados separadamente, cada um gerando suas próprias CVEs. O recorte mais revelador é a coluna de ransomware — Fortinet, SonicWall, Ivanti e Oracle têm uma proporção de entradas ligadas a ransomware maior do que a contagem bruta sugere, porque é por appliances de VPN e de borda que os operadores de ransomware de fato entram. \"A Microsoft tem mais KEVs\" é verdade e, em geral, desinteressante; \"a Fortinet tem 14, e mais da metade está ligada a ransomware\" é uma descoberta."
+          pt-pt: "Nem por isso. O número da Microsoft engana: abrange uma linha de produtos com dezenas de componentes com versões independentes, cada um a gerar a sua própria CVE. O recorte mais revelador é a coluna do ransomware — Fortinet, SonicWall, Ivanti e Oracle têm todas uma percentagem de entradas associadas a ransomware superior à que o seu número bruto faria supor, porque é através de equipamentos VPN e de perímetro que os operadores de ransomware realmente entram. «A Microsoft é quem tem mais KEV» é verdade e, em grande medida, desinteressante; «a Fortinet tem 14 e mais de metade estão associadas a ransomware» é uma descoberta."
         confidence: 10
         reference:
           - docs/3-vulnerabilities/02-cisa-kev/en.md

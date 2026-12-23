@@ -4,16 +4,37 @@ data:
   - name:
       en: "Ports, networks, operating systems"
       cn: "端口、网络与操作系统"
+      es: "Puertos, redes, sistemas operativos"
+      ja: "ポート、ネットワーク、オペレーティングシステム"
+      de: "Ports, Netze, Betriebssysteme"
+      ko: "포트, 네트워크, 운영체제"
+      pl: "Porty, sieci, systemy operacyjne"
+      pt-br: "Portas, redes, sistemas operacionais"
+      pt-pt: "Portos, redes, sistemas operativos"
     qa:
       - id: odd-ports
         question:
           en: "Why do so many nginx hosts run on port 8880 or 8443?"
           cn: "为什么这么多 nginx 跑在 8880 或 8443 这种端口上？"
+          es: "¿Por qué tantos hosts con nginx funcionan en el puerto 8880 u 8443?"
+          ja: "ポート 8880 や 8443 で動いている nginx ホストがこれほど多いのはなぜですか？"
+          de: "Warum laufen so viele nginx-Hosts auf Port 8880 oder 8443?"
+          ko: "왜 그렇게 많은 nginx 호스트가 8880 또는 8443 포트에서 동작합니까?"
+          pl: "Dlaczego tyle hostów z nginx działa na porcie 8880 lub 8443?"
+          pt-br: "Por que tantos hosts nginx rodam na porta 8880 ou 8443?"
+          pt-pt: "Porque é que tantos servidores nginx correm no porto 8880 ou 8443?"
         answer:
           en: >
             Those are not random choices — 8880 and 8443 are the defaults of specific panels and proxy stacks. A non-standard port in front of nginx is usually a tunnel or a management panel, which means the port alone identifies the stack before you ever connect. That is why port distributions are worth charting rather than listing: a port distribution is a fingerprint of a population's deployment practices, and deployment practices map to attack surface.
           cn: >
             那些不是随手挑的——8880 和 8443 是特定面板和代理栈的默认值。nginx 前面的非标准端口通常意味着一个隧道或管理面板，也就是说光看端口、还没连上去，你就已经知道那套栈是什么了。这就是端口分布值得画成图、而不只是列一张表的原因：端口分布是一群人部署习惯的指纹，而部署习惯直接对应攻击面。
+          es: "No son elecciones al azar: 8880 y 8443 son los puertos predeterminados de determinados paneles y pilas de proxy. Un puerto no estándar delante de nginx suele ser un túnel o un panel de administración, lo que significa que el puerto por sí solo identifica la pila antes incluso de que te conectes. Por eso merece la pena representar las distribuciones de puertos en un gráfico en lugar de enumerarlas: una distribución de puertos es una huella de las prácticas de despliegue de una población, y las prácticas de despliegue se corresponden con la superficie de ataque."
+          ja: "適当に選ばれた番号ではありません。8880 と 8443 は、特定の管理パネルやプロキシスタックのデフォルトです。nginx の前段に非標準ポートがある場合、たいていはトンネルか管理パネルなので、接続する前からポートだけでスタックが特定できます。ポート分布を一覧ではなくグラフにする価値があるのはそのためです。ポート分布は、ある集団のデプロイ慣行を示すフィンガープリントであり、デプロイ慣行はアタックサーフェスに直結します。"
+          de: "Das ist keine zufällige Wahl – 8880 und 8443 sind die Standardports bestimmter Panels und Proxy-Stacks. Ein Nicht-Standardport vor nginx ist meist ein Tunnel oder ein Management-Panel, das heißt, schon der Port verrät den Stack, bevor Sie überhaupt eine Verbindung aufbauen. Deshalb lohnt es sich, Portverteilungen grafisch darzustellen, statt sie nur aufzulisten: Eine Portverteilung ist ein Fingerprint der Deployment-Praxis einer Population, und die Deployment-Praxis lässt sich auf die Angriffsfläche abbilden."
+          ko: "무작위 선택이 아닙니다. 8880과 8443은 특정 패널과 프록시 스택의 기본값입니다. nginx 앞에 비표준 포트가 있다면 대개 터널이나 관리 패널이라는 뜻이며, 이는 연결하기도 전에 포트만으로 스택을 식별할 수 있음을 의미합니다. 그래서 포트 분포는 목록으로 나열하기보다 차트로 그릴 가치가 있습니다. 포트 분포는 어떤 집단의 배포 관행을 보여 주는 fingerprint이며, 배포 관행은 공격 표면과 대응됩니다."
+          pl: "To nie są przypadkowe wybory – 8880 i 8443 to domyślne porty konkretnych paneli i stosów proxy. Niestandardowy port przed nginx to zwykle tunel albo panel zarządzania, a to oznacza, że sam port identyfikuje stos, zanim w ogóle się połączysz. Właśnie dlatego rozkłady portów warto pokazywać na wykresach, a nie tylko wypisywać: rozkład portów to fingerprint praktyk wdrożeniowych danej populacji, a praktyki wdrożeniowe przekładają się na powierzchnię ataku."
+          pt-br: "Não são escolhas aleatórias — 8880 e 8443 são os padrões de painéis e stacks de proxy específicos. Uma porta fora do padrão na frente do nginx geralmente é um túnel ou um painel de gerenciamento, o que significa que a porta sozinha identifica a stack antes mesmo de você se conectar. É por isso que vale a pena colocar a distribuição de portas em gráfico em vez de só listá-la: ela é um fingerprint das práticas de implantação de uma população, e práticas de implantação se traduzem em superfície de ataque."
+          pt-pt: "Não são escolhas aleatórias — 8880 e 8443 são as predefinições de determinados painéis e stacks de proxy. Um porto não padrão à frente do nginx é normalmente um túnel ou um painel de gestão, o que significa que o porto, por si só, identifica a stack antes sequer de estabeleceres ligação. É por isso que vale a pena representar as distribuições de portos em gráfico em vez de as listar: uma distribuição de portos é a impressão digital das práticas de implementação de uma população, e essas práticas correspondem à superfície de ataque."
         confidence: 10
         reference:
           - docs/2-exposure/03-ports-networks-os/en.md

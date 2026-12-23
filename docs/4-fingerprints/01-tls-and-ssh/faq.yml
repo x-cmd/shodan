@@ -4,16 +4,37 @@ data:
   - name:
       en: "TLS and SSH fingerprints"
       cn: "TLS 与 SSH 指纹"
+      es: "Huellas TLS y SSH"
+      ja: "TLS と SSH のフィンガープリント"
+      de: "TLS- und SSH-Fingerprints"
+      ko: "TLS 및 SSH fingerprint"
+      pl: "Fingerprinty TLS i SSH"
+      pt-br: "Fingerprints de TLS e SSH"
+      pt-pt: "Impressões digitais TLS e SSH"
     qa:
       - id: jarm-vs-cert
         question:
           en: "Why fingerprint the TLS stack when there is already a certificate?"
           cn: "已经有证书了，为什么还要给 TLS 协议栈做指纹？"
+          es: "¿Para qué obtener la huella de la pila TLS si ya hay un certificado?"
+          ja: "証明書があるのに、なぜ TLS スタックのフィンガープリントを取るのですか？"
+          de: "Wozu den TLS-Stack fingerprinten, wenn es schon ein Zertifikat gibt?"
+          ko: "이미 인증서가 있는데 왜 TLS 스택의 fingerprint를 수집합니까?"
+          pl: "Po co robić fingerprint stosu TLS, skoro jest już certyfikat?"
+          pt-br: "Por que fazer fingerprint da stack TLS se já existe um certificado?"
+          pt-pt: "Para quê obter a impressão digital da stack TLS se já existe um certificado?"
         answer:
           en: >
             Because a certificate says who is presenting, not what is terminating. Many hosts serve a valid certificate from a CDN while still exposing the fingerprint of the proxy in front of it. JARM — an active fingerprint that sends a malformed ClientHello and reads the reaction — tells you how many real implementations sit behind one apparent service, and therefore which advisories apply to each. The SSH fingerprint distribution is the "how many people reuse the same private key" chart, which is both a security finding and a way to count a population.
           cn: >
             因为证书说明的是「谁在出示」，不是「谁在终结」。很多主机从 CDN 拿一张合法证书，暴露出来的却仍是前面那个代理的指纹。JARM —— 主动发送畸形 ClientHello 再读回应的指纹方法 —— 能告诉你所谓「一种服务」背后实际有几套实现，因此也知道每个分别适用哪些公告。而 SSH 指纹分布就是「有多少人复用同一把私钥」那张图，既是安全发现，也是给一个群体点数的方式。
+          es: "Porque un certificado dice quién se presenta, no qué termina la conexión. Muchos hosts sirven un certificado válido de una CDN y aun así exponen la huella del proxy que tienen delante. JARM —una huella activa que envía un ClientHello mal formado y lee la reacción— te dice cuántas implementaciones reales hay detrás de un servicio aparentemente único y, por tanto, qué avisos de seguridad se aplican a cada una. La distribución de huellas SSH es el gráfico de «cuánta gente reutiliza la misma clave privada», que es a la vez un hallazgo de seguridad y una forma de contar una población."
+          ja: "証明書が示すのは誰が名乗っているかであって、何が終端しているかではないからです。多くのホストは、CDN の有効な証明書を提示しながら、その前段にあるプロキシのフィンガープリントもさらけ出しています。JARM は、不正な形式の ClientHello を送って反応を読み取るアクティブフィンガープリントです。これを使うと、見かけ上 1 つのサービスの背後に実際の実装がいくつあるか、ひいてはそれぞれにどのアドバイザリが当てはまるかがわかります。SSH フィンガープリントの分布は「同じ秘密鍵をどれだけ多くの人が使い回しているか」を示すグラフで、セキュリティ上の発見であると同時に、集団の数を数える手段にもなります。"
+          de: "Weil ein Zertifikat sagt, wer sich ausweist, nicht, was die Verbindung terminiert. Viele Hosts liefern ein gültiges Zertifikat eines CDN aus und geben trotzdem den Fingerprint des davorstehenden Proxys preis. JARM – ein aktiver Fingerprint, der ein fehlerhaftes ClientHello sendet und die Reaktion auswertet – zeigt Ihnen, wie viele tatsächliche Implementierungen hinter einem scheinbar einzigen Dienst stehen und damit, welche Advisories für jede davon gelten. Die Verteilung der SSH-Fingerprints ist das Diagramm zur Frage „Wie viele Leute verwenden denselben privaten Schlüssel wieder?“ – was sowohl ein Sicherheitsbefund als auch eine Methode ist, eine Population zu zählen."
+          ko: "인증서는 누가 자신을 제시하는지를 알려 줄 뿐, 무엇이 연결을 종단하는지는 알려 주지 않기 때문입니다. 많은 호스트가 CDN의 유효한 인증서를 제공하면서도 그 앞단 프록시의 fingerprint를 그대로 노출합니다. 잘못된 형식의 ClientHello를 보내고 반응을 읽는 능동형 fingerprint인 JARM은 겉보기에 하나인 서비스 뒤에 실제 구현체가 몇 개 있는지, 따라서 각각에 어떤 보안 권고가 적용되는지를 알려 줍니다. SSH fingerprint 분포는 \"얼마나 많은 사람이 같은 개인 키를 재사용하는가\"를 보여 주는 차트이며, 이는 보안상의 발견인 동시에 집단의 규모를 세는 방법이기도 합니다."
+          pl: "Bo certyfikat mówi, kto się przedstawia, a nie co terminuje połączenie. Wiele hostów serwuje prawidłowy certyfikat z CDN, a mimo to ujawnia fingerprint stojącego przed nimi proxy. JARM – aktywny fingerprint, który wysyła zniekształcony ClientHello i odczytuje reakcję – pokazuje, ile rzeczywistych implementacji kryje się za jedną pozorną usługą, a więc które advisory dotyczą każdej z nich. Rozkład fingerprintów SSH to z kolei wykres pod tytułem „ilu ludzi używa tego samego klucza prywatnego”, co jest zarówno odkryciem z zakresu bezpieczeństwa, jak i sposobem na policzenie populacji."
+          pt-br: "Porque um certificado diz quem está se apresentando, não o que está terminando a conexão. Muitos hosts servem um certificado válido de uma CDN e ainda assim expõem o fingerprint do proxy que está na frente dele. O JARM — um fingerprint ativo que envia um ClientHello malformado e lê a reação — mostra quantas implementações reais estão por trás de um serviço aparentemente único e, portanto, quais alertas de segurança se aplicam a cada uma. A distribuição de fingerprints SSH é o gráfico de \"quantas pessoas reutilizam a mesma chave privada\", o que é tanto um achado de segurança quanto uma forma de contar uma população."
+          pt-pt: "Porque um certificado diz quem se apresenta, não o que termina a ligação. Muitos servidores apresentam um certificado válido de uma CDN e continuam a expor a impressão digital do proxy que está à frente. O JARM — uma impressão digital ativa que envia um ClientHello malformado e analisa a reação — diz-te quantas implementações reais estão por trás de um serviço aparentemente único e, portanto, que avisos de segurança se aplicam a cada uma. A distribuição das impressões digitais SSH é o gráfico de «quantas pessoas reutilizam a mesma chave privada», o que é simultaneamente uma descoberta de segurança e uma forma de contar uma população."
         confidence: 10
         reference:
           - docs/4-fingerprints/01-tls-and-ssh/en.md

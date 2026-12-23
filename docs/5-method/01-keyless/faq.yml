@@ -4,16 +4,37 @@ data:
   - name:
       en: "The keyless path"
       cn: "免 key 的那条路"
+      es: "La vía sin clave"
+      ja: "キー不要の方法"
+      de: "Der Weg ohne Key"
+      ko: "키 없이 사용하는 경로"
+      pl: "Ścieżka bez klucza"
+      pt-br: "O caminho sem chave"
+      pt-pt: "A via sem chave"
     qa:
       - id: no-api-key
         question:
           en: "Do I need an API key for these?"
           cn: "这些图需要 API key 吗？"
+          es: "¿Necesito una API key para esto?"
+          ja: "これらを使うのに API キーは必要ですか？"
+          de: "Brauche ich dafür einen API-Key?"
+          ko: "이것들을 사용하려면 API 키가 필요합니까?"
+          pl: "Czy potrzebuję do tego klucza API?"
+          pt-br: "Preciso de uma chave de API para isso?"
+          pt-pt: "Preciso de uma chave de API para isto?"
         answer:
           en: >
             Not for the last page. Shodan's internetdb endpoint returns the same per-host structure — ports, hostnames, CPEs, tags, vulns — with no key, no account and no rate-limit negotiation: one curl per IP. That makes it the right tool for a first look at any list of addresses you have just been handed, and it is fifteen lines of jq to turn into a port histogram. Note that a Not Found response means "we have nothing on this host", not "the host is down".
           cn: >
             最后一页不需要。Shodan 的 internetdb 端点返回同样的逐主机结构——端口、主机名、CPE、标签、漏洞——不需要 key、不需要账号、不用协商限流：每个 IP 一次 curl。所以拿到任何一份地址清单先扫一遍，它是再合适不过的工具，而且十五行 jq 就能变成一张端口直方图。注意：返回 Not Found 的意思是「我们没有这台主机的信息」，不是「这台机器挂了」。
+          es: "Para la última página, no. El endpoint internetdb de Shodan devuelve la misma estructura por host —puertos, nombres de host, CPE, etiquetas, vulnerabilidades— sin clave, sin cuenta y sin negociar límites de peticiones: un curl por IP. Eso lo convierte en la herramienta adecuada para un primer vistazo a cualquier lista de direcciones que te acaben de pasar, y bastan quince líneas de jq para convertirlo en un histograma de puertos. Ten en cuenta que una respuesta Not Found significa «no tenemos nada sobre este host», no «el host está caído»."
+          ja: "最後のページについては不要です。Shodan の internetdb エンドポイントは、ホストごとに同じ構造（ports、hostnames、CPEs、tags、vulns）を返します。キーもアカウントもレート制限の交渉もいりません。IP ごとに curl を 1 回叩くだけです。そのため、渡されたばかりのアドレス一覧にまず目を通すには最適なツールで、jq を 15 行書けばポートのヒストグラムにできます。なお、Not Found という応答は「このホストについてのデータがない」という意味であって、「ホストがダウンしている」という意味ではありません。"
+          de: "Für die letzte Seite nicht. Der internetdb-Endpunkt von Shodan liefert dieselbe Struktur pro Host – Ports, Hostnamen, CPEs, Tags, Vulns – ohne Key, ohne Konto und ohne Aushandeln von Rate-Limits: ein curl pro IP. Damit ist er das richtige Werkzeug für einen ersten Blick auf jede Adressliste, die man Ihnen gerade in die Hand gedrückt hat, und mit fünfzehn Zeilen jq wird daraus ein Port-Histogramm. Beachten Sie, dass eine Not-Found-Antwort „wir haben nichts zu diesem Host“ bedeutet, nicht „der Host ist offline“."
+          ko: "마지막 페이지에는 필요하지 않습니다. Shodan의 internetdb endpoint는 포트, 호스트명, CPE, 태그, 취약점이라는 동일한 호스트별 구조를 반환하며, 키도 계정도 rate limit 협상도 필요 없습니다. IP당 curl 한 번이면 됩니다. 따라서 방금 넘겨받은 주소 목록을 처음 살펴볼 때 적합한 도구이며, jq 15줄이면 포트 히스토그램으로 바꿀 수 있습니다. Not Found 응답은 \"호스트가 다운되었다\"가 아니라 \"이 호스트에 대한 데이터가 없다\"는 뜻임에 유의하십시오."
+          pl: "Nie na ostatniej stronie. Endpoint internetdb Shodana zwraca tę samą strukturę dla pojedynczego hosta – porty, nazwy hostów, CPE, tagi, podatności – bez klucza, bez konta i bez negocjowania limitów zapytań: jeden curl na adres IP. To czyni go właściwym narzędziem do pierwszego rzutu oka na dowolną listę adresów, którą właśnie ktoś ci wręczył, a przerobienie wyników na histogram portów to piętnaście linii jq. Pamiętaj, że odpowiedź Not Found oznacza „nie mamy nic o tym hoście”, a nie „host nie działa”."
+          pt-br: "Para a última página, não. O endpoint internetdb do Shodan retorna a mesma estrutura por host — portas, hostnames, CPEs, tags, vulns — sem chave, sem conta e sem negociar rate limit: um curl por IP. Isso faz dele a ferramenta certa para uma primeira olhada em qualquer lista de endereços que acabaram de te passar, e bastam quinze linhas de jq para transformar o resultado em um histograma de portas. Observe que uma resposta Not Found significa \"não temos nada sobre este host\", e não \"o host está fora do ar\"."
+          pt-pt: "Para a última página, não. O endpoint internetdb do Shodan devolve a mesma estrutura por servidor — ports, hostnames, CPEs, tags, vulns — sem chave, sem conta e sem negociar limites de pedidos: um curl por IP. Isso faz dele a ferramenta certa para um primeiro olhar sobre qualquer lista de endereços que te tenham acabado de entregar, e bastam quinze linhas de jq para a transformar num histograma de portos. Atenção: uma resposta Not Found significa «não temos nada sobre este servidor», e não «o servidor está em baixo»."
         confidence: 10
         reference:
           - docs/5-method/01-keyless/en.md
